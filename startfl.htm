@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Women's day💖</title>
+    <style>
+      body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #ffe1ec, #ffcce7);
+        font-family: "Poppins", sans-serif;
+        overflow: hidden;
+      }
+
+      /* Hiệu ứng chữ */
+      .greetings {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        font-size: 3rem;
+        font-weight: 700;
+        color: #ff1493;
+        text-shadow: 0 3px 8px rgba(255, 105, 180, 0.6);
+        animation: float 2s ease-in-out infinite alternate;
+      }
+
+      .greetings span {
+        display: inline-block;
+        animation: bounce 1.5s infinite ease-in-out;
+      }
+
+      .greetings span:nth-child(odd) {
+        animation-delay: 0.2s;
+      }
+
+      .greetings span:nth-child(even) {
+        animation-delay: 0.4s;
+      }
+
+      @keyframes bounce {
+        0% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-10px);
+        }
+        100% {
+          transform: translateY(0);
+        }
+      }
+
+      /* Nút dễ thương */
+      .cute-btn {
+        display: inline-block;
+        background: linear-gradient(135deg, #ffb6c1, #ff69b4);
+        color: white;
+        font-size: 18px;
+        font-weight: 600;
+        text-decoration: none;
+        padding: 12px 30px;
+        border-radius: 30px;
+        box-shadow: 0 4px 15px rgba(255, 105, 180, 0.4);
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+        margin-top: 30px;
+      }
+
+      .cute-btn:hover {
+        background: linear-gradient(135deg, #ff69b4, #ff1493);
+        box-shadow: 0 6px 20px rgba(255, 20, 147, 0.5);
+        transform: scale(1.05);
+      }
+
+      .cute-btn::after {
+        content: "💖";
+        position: absolute;
+        right: 15px;
+        opacity: 0;
+        transition: all 0.4s ease;
+      }
+
+      .cute-btn:hover::after {
+        opacity: 1;
+        right: 10px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="greetings">
+      <span>H</span>
+      <span>A</span>
+      <span>P</span>
+      <span>P</span>
+      <span>Y</span>
+      <span>WOMEN'S</span>
+      <span>DAY</span>
+    </div>
+
+    <a href="/flower/flower" class="cute-btn">🌷 Ấn đây nee 🌷</a>
+
+    <audio id="myAudio" autoplay loop>
+      <source src="../ssstikio-1703694315342_ehaSa1Sg.mp3" type="audio/mp3" />
+      Your browser does not support the audio element.
+    </audio>
+  </body>
+</html>
